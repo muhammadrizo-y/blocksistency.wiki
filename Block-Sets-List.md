@@ -7,7 +7,7 @@
 - Most `Chiseled` and `Chiseled Bricks` blocks have **mossy** and **cracked** variants in addition to the regular one
 - Most `Pillar` blocks have **mossy** and **cracked** variants in addition to the regular one
 
-## Stone
+# Stone
 
 > Note: Polished Stone is now in between Stone and Stone Bricks in the 2x2 crafting progression (Base -> Polished -> Bricks -> Tiles)
 
