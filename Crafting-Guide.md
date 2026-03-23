@@ -10,6 +10,8 @@
 
 Smelt `Base` -> `Smooth`
 
+<img width="600" height="328" alt="example_smooth_smelting" src="https://github.com/user-attachments/assets/bcd2277c-72d6-4a94-b3ed-52689333cd61" />
+
 ## Polished
 
 2x2 `Base` -> `Polished`
@@ -50,12 +52,30 @@ Smelt `Base` -> `Smooth`
 
 ## Stairs
 
+<img width="700" height="328" alt="example_stairs_crafting" src="https://github.com/user-attachments/assets/75c733c3-767b-4107-aa9f-bf8262ea433d" />
+
 ## Slab
 
+<img width="700" height="328" alt="example_slab_crafting" src="https://github.com/user-attachments/assets/800bc5c2-f174-4e70-8ab6-f3516fc27943" />
+
 ## Wall
+
+<img width="700" height="328" alt="example_wall_crafting" src="https://github.com/user-attachments/assets/7f8263e6-8cc5-4a22-a9ec-494a10b9f6c9" />
+
+# Pressure Plate
+
+<img width="700" height="328" alt="example_pressure_plate_crafting" src="https://github.com/user-attachments/assets/1fd292bf-e9ad-46e6-8f95-85d7a4124cae" />
+
+<img width="700" height="328" alt="example_button_crafting" src="https://github.com/user-attachments/assets/97bf88ce-3c7a-4805-b158-deb6af7a7c11" />
 
 ***
 
 ## Mossy
 
+<img width="700" height="328" alt="example_mossy_from_vine_crafting" src="https://github.com/user-attachments/assets/e60195ae-7280-4bc4-9e98-59b980954dc3" />
+
+<img width="700" height="328" alt="example_mossy_from_moss_block_crafting" src="https://github.com/user-attachments/assets/4e75e17f-b9aa-4626-8966-74e40a23eaf8" />
+
 ## Cracked
+
+<img width="600" height="328" alt="example_cracked_smelting" src="https://github.com/user-attachments/assets/c941fbc5-667e-4ad2-a9c2-de6523296b74" />
