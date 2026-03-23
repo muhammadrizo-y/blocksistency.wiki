@@ -52,6 +52,8 @@ Smelt `Base` -> `Smooth`
 
 ## Stairs
 
+> The result is 6 if "Better Recipes" built-in datapack is on, if not, it is the default 4.
+
 <img width="700" height="328" alt="example_stairs_crafting" src="https://github.com/user-attachments/assets/75c733c3-767b-4107-aa9f-bf8262ea433d" />
 
 ## Slab
@@ -64,9 +66,19 @@ Smelt `Base` -> `Smooth`
 
 # Pressure Plate
 
-<img width="700" height="328" alt="example_pressure_plate_crafting" src="https://github.com/user-attachments/assets/1fd292bf-e9ad-46e6-8f95-85d7a4124cae" />
+> Pressure Plates are usually crafted from the `Polished` variant of their block, but sometimes they're crafted from the `Base` block (like Stone)
 
-<img width="700" height="328" alt="example_button_crafting" src="https://github.com/user-attachments/assets/97bf88ce-3c7a-4805-b158-deb6af7a7c11" />
+> The result is 8 if "Better Recipes" built-in datapack is on, if not, it is the default 1.
+
+<img width="700" height="328" alt="example_pressure_plate_crafting" src="https://github.com/user-attachments/assets/1fd292bf-e9ad-46e6-8f95-85d7a4124cae" />
+ 
+# Button
+
+> Buttons are usually crafted from the `Polished` variant of their block, but sometimes they're crafted from the `Base` block (like Stone)
+
+> The result is 4 if "Better Recipes" built-in datapack is on, if not, it is the default 1.
+
+<img width="700" height="328" alt="example_button_crafting" src="https://github.com/user-attachments/assets/2fa92ae5-218c-4ff4-841d-cd992a214e1f" />
 
 ***
 
