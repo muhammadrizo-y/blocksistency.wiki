@@ -64,7 +64,7 @@ Smelt `Base` -> `Smooth`
 
 <img width="700" height="328" alt="example_wall_crafting" src="https://github.com/user-attachments/assets/7f8263e6-8cc5-4a22-a9ec-494a10b9f6c9" />
 
-# Pressure Plate
+## Pressure Plate
 
 > Pressure Plates are usually crafted from the `Polished` variant of their block, but sometimes they're crafted from the `Base` block (like Stone)
 
@@ -72,7 +72,7 @@ Smelt `Base` -> `Smooth`
 
 <img width="700" height="328" alt="example_pressure_plate_crafting" src="https://github.com/user-attachments/assets/1fd292bf-e9ad-46e6-8f95-85d7a4124cae" />
  
-# Button
+## Button
 
 > Buttons are usually crafted from the `Polished` variant of their block, but sometimes they're crafted from the `Base` block (like Stone)
 
