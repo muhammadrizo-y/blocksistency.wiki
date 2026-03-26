@@ -1,8 +1,8 @@
 ### Notes
 
 - 🟩 indicates this block and all its variants are already in vanilla Minecraft.
-- 🟡 indicates this block is already in vanilla Minecraft but might be missing some forms or variants
-- 🔶 indicates this block is added by the mod.
+- 🟡 indicates this block is already in vanilla Minecraft but might be missing some forms or variants which are added by the mod.
+- 🔶 indicates this block and all its variants are added by the mod.
 - Every block except `Chiseled`, `Chiseled Bricks` and `Pillar` blocks have **stairs**, **slab** and **wall** forms
 - Most `Chiseled` and `Chiseled Bricks` blocks have **mossy** and **cracked** variants in addition to the regular one
 - Most `Pillar` blocks have **mossy** and **cracked** variants in addition to the regular one
@@ -91,7 +91,7 @@
 
 # Deepslate
 
-- 🔶 Deepslate (*_stairs_, _slab_, _wall_)
+- 🟡 Deepslate (*_stairs_, _slab_, _wall_)
 - 🟡 Chiseled Deepslate (*_mossy_, _cracked_)
 - 🟩 Cobbled Deepslate
 - 🔶 Mossy Cobbled Deepslate
@@ -108,6 +108,46 @@
 - 🔶 Mossy Deepslate Tiles
 - 🟡 Cracked Deepslate Tiles (*_stairs_, _slab_, _wall_)
 - 🔶 Deepslate Pillar
+
+# Bricks
+
+- 🔶 Chiseled Bricks
+- 🔶 Mossy Bricks
+- 🔶 Cracked Bricks
+
+# Sandstone
+
+- 🟩 Sandstone
+- 🟡 Chiseled Sandstone (*_cracked_)
+- 🔶 Cobbled Sandstone
+- 🟡 Smooth Sandstone (*_wall_)
+- 🟡 Cut Sandstone (*_stairs_, _wall_)
+- 🔶 Polished Sandstone
+- 🔶 Sandstone Bricks
+- 🔶 Cracked Andesite Bricks
+- 🔶 Chiseled Sandstone Bricks
+- 🔶 Sandstone Plates
+- 🔶 Cracked Sandstone Plates
+- 🔶 Sandstone Tiles
+- 🔶 Cracked Sandstone Tiles
+- 🔶 Sandstone Pillar
+
+# Red Sandstone
+
+- 🟩 Red Sandstone
+- 🟡 Chiseled Red Sandstone (*_cracked_)
+- 🔶 Cobbled Red Sandstone
+- 🟡 Smooth Red Sandstone (*_wall_)
+- 🟡 Cut Red Sandstone (*_stairs_, _wall_)
+- 🔶 Polished Red Sandstone
+- 🔶 Red Sandstone Bricks
+- 🔶 Cracked Andesite Bricks
+- 🔶 Chiseled Red Sandstone Bricks
+- 🔶 Red Sandstone Plates
+- 🔶 Cracked Red Sandstone Plates
+- 🔶 Red Sandstone Tiles
+- 🔶 Cracked Red Sandstone Tiles
+- 🔶 Red Sandstone Pillar
 
 ***
 
