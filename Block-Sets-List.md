@@ -149,6 +149,24 @@
 - 🔶 Cracked Red Sandstone Tiles
 - 🔶 Red Sandstone Pillar
 
+# Nether Bricks
+- 🟡 Nether Bricks (*_fence gate_)
+- 🟡 Cracked Nether Bricks (*_stairs_, _slab_, _wall_, _fence_, _fence gate_)
+- 🟡 Chiseled Nether Bricks (*_cracked_)
+- 🔶 Nether Brick Pillar
+
+# Crimson (Red) Nether Bricks
+- 🟡 Crimson Nether Bricks (*_fence_, _fence gate_)
+- 🔶 Cracked Crimson Nether Bricks
+- 🔶 Chiseled Crimson Nether Bricks
+- 🔶 Crimson Nether Brick Pillar
+
+# Warped Nether Bricks
+- 🔶 Warped Nether Bricks
+- 🔶 Cracked Warped Nether Bricks
+- 🔶 Chiseled Warped Nether Bricks
+- 🔶 Warped Nether Brick Pillar
+
 ***
 
 > More block sets coming soon!
