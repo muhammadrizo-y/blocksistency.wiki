@@ -28,10 +28,6 @@ Icon | Meaning
 - Most `Chiseled` and `Chiseled Bricks` blocks also have **mossy** and **cracked** variants.
 - Most `Pillar` blocks also have **mossy** and **cracked** variants.
 
-## Contents
-
-[[Stone](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#stone)](#stone) · [[Granite / Diorite / Andesite](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#granite--diorite--andesite)](#granite--diorite--andesite) · [[Deepslate](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#deepslate)](#deepslate) · [[Bricks](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#bricks)](#bricks) · [[Sandstone / Red Sandstone](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#sandstone--red-sandstone)](#sandstone--red-sandstone) · [[Nether Bricks](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#nether-bricks)](#nether-bricks) · [[Crimson Nether Bricks](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#crimson-red-nether-bricks)](#crimson-red-nether-bricks) · [[Warped Nether Bricks](https://claude.ai/chat/2c73655a-93b7-43c4-9249-0dfd4f5fb9b5#warped-nether-bricks)](#warped-nether-bricks)
-
 ---
 
 ## Stone
