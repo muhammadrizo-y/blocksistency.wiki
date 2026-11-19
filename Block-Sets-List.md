@@ -1,20 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>Legend</h2>
-
-Icon | Meaning
--- | --
-🟩 | Block and all its variants are already in vanilla Minecraft
-🟡 | Block is in vanilla, but the mod adds missing forms or variants (listed in the Mod adds column)
-🔶 | Block and all its variants are added by the mod
-
-
-<hr>
-<blockquote>
-<p>More block sets coming soon!</p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html>## Legend
+## Legend
 
 | Icon | Meaning |
 |:---:|---|
